@@ -88,5 +88,5 @@ variable "environment" {
 variable "cpu_alarm_threshold" {
   description = "CPU percentage that triggers the alarm."
   type        = number
-  default     = 80
+  default     = 75
 }

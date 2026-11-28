@@ -1,0 +1,5 @@
+assignment1/terraform/dev/main.tf:    key          = "assignment1/dev/terraform.tfstate"
+assignment1/terraform/staging/main.tf:    key          = "assignment1/staging/terraform.tfstate"
+assignment1/terraform/prod/main.tf:    key          = "assignment1/prod/terraform.tfstate"
+2026-11-28 01:49:01      28404 assignment1/dev/terraform.tfstate
+2026-11-28 02:05:06      29088 assignment1/staging/terraform.tfstate
