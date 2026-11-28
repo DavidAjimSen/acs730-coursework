@@ -1,0 +1,1273 @@
+module.app.data.aws_availability_zones.available: Reading...
+module.app.data.aws_region.current: Reading...
+module.app.data.aws_ami.al2023[0]: Reading...
+module.app.data.aws_ssm_parameter.db_password: Reading...
+module.app.aws_vpc.main: Refreshing state... [id=vpc-04bc7b62f5a069620]
+module.app.data.aws_region.current: Read complete after 0s [id=us-east-1]
+module.app.data.aws_availability_zones.available: Read complete after 0s [id=us-east-1]
+module.app.data.aws_ssm_parameter.db_password: Read complete after 0s [id=/assignment1/prod/db_password]
+module.app.data.aws_ami.al2023[0]: Read complete after 1s [id=ami-02771ddfb8e749b97]
+module.app.aws_subnet.public["b"]: Refreshing state... [id=subnet-00501b47ec3758861]
+module.app.aws_subnet.public["a"]: Refreshing state... [id=subnet-00423341882cf125b]
+module.app.aws_internet_gateway.main: Refreshing state... [id=igw-0311c62e245412492]
+module.app.aws_security_group.web: Refreshing state... [id=sg-0f06f3410eca5b279]
+module.app.aws_route_table.public: Refreshing state... [id=rtb-0efa0240203b548ef]
+module.app.aws_route_table_association.public["a"]: Refreshing state... [id=rtbassoc-04246a2bc52c4364d]
+module.app.aws_route_table_association.public["b"]: Refreshing state... [id=rtbassoc-0bfb9d9adb214e2dd]
+module.app.aws_instance.web: Refreshing state... [id=i-06472a7d490c57604]
+module.app.aws_cloudwatch_metric_alarm.cpu: Refreshing state... [id=acs730-lab5-dajimoko-prod-cpu-high]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  - destroy
+
+Terraform will perform the following actions:
+
+  # module.app.aws_cloudwatch_metric_alarm.cpu will be destroyed
+  - resource "aws_cloudwatch_metric_alarm" "cpu" {
+      - actions_enabled                       = true -> null
+      - alarm_actions                         = [] -> null
+      - alarm_description                     = "High CPU on the web server" -> null
+      - alarm_name                            = "acs730-lab5-dajimoko-prod-cpu-high" -> null
+      - arn                                   = "arn:aws:cloudwatch:us-east-1:656614606275:alarm:acs730-lab5-dajimoko-prod-cpu-high" -> null
+      - comparison_operator                   = "GreaterThanThreshold" -> null
+      - datapoints_to_alarm                   = 0 -> null
+      - dimensions                            = {
+          - "InstanceId" = "i-06472a7d490c57604"
+        } -> null
+      - evaluation_periods                    = 1 -> null
+      - id                                    = "acs730-lab5-dajimoko-prod-cpu-high" -> null
+      - insufficient_data_actions             = [] -> null
+      - metric_name                           = "CPUUtilization" -> null
+      - namespace                             = "AWS/EC2" -> null
+      - ok_actions                            = [] -> null
+      - period                                = 300 -> null
+      - statistic                             = "Average" -> null
+      - tags                                  = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+        } -> null
+      - tags_all                              = {
+          - "Course"      = "ACS730"
+          - "Environment" = "prod"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - threshold                             = 75 -> null
+      - treat_missing_data                    = "missing" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # module.app.aws_instance.web will be destroyed
+  - resource "aws_instance" "web" {
+      - ami                                  = "ami-02771ddfb8e749b97" -> null
+      - arn                                  = "arn:aws:ec2:us-east-1:656614606275:instance/i-06472a7d490c57604" -> null
+      - associate_public_ip_address          = true -> null
+      - availability_zone                    = "us-east-1a" -> null
+      - cpu_core_count                       = 1 -> null
+      - cpu_threads_per_core                 = 2 -> null
+      - disable_api_stop                     = false -> null
+      - disable_api_termination              = false -> null
+      - ebs_optimized                        = false -> null
+      - get_password_data                    = false -> null
+      - hibernation                          = false -> null
+      - id                                   = "i-06472a7d490c57604" -> null
+      - instance_initiated_shutdown_behavior = "stop" -> null
+      - instance_state                       = "running" -> null
+      - instance_type                        = "t3.micro" -> null
+      - ipv6_address_count                   = 0 -> null
+      - ipv6_addresses                       = [] -> null
+      - monitoring                           = false -> null
+      - placement_partition_number           = 0 -> null
+      - primary_network_interface_id         = "eni-019f52af84954f059" -> null
+      - private_dns                          = "ip-10-44-1-161.ec2.internal" -> null
+      - private_ip                           = "10.44.1.161" -> null
+      - public_dns                           = "ec2-23-20-220-201.compute-1.amazonaws.com" -> null
+      - public_ip                            = "23.20.220.201" -> null
+      - secondary_private_ips                = [] -> null
+      - security_groups                      = [] -> null
+      - source_dest_check                    = true -> null
+      - subnet_id                            = "subnet-00423341882cf125b" -> null
+      - tags                                 = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-prod-web"
+        } -> null
+      - tags_all                             = {
+          - "Course"      = "ACS730"
+          - "Environment" = "prod"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-prod-web"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - tenancy                              = "default" -> null
+      - user_data                            = "c82977ea405e9f84a2e1fab4d57d01967f2716b8" -> null
+      - user_data_replace_on_change          = false -> null
+      - vpc_security_group_ids               = [
+          - "sg-0f06f3410eca5b279",
+        ] -> null
+        # (8 unchanged attributes hidden)
+
+      - capacity_reservation_specification {
+          - capacity_reservation_preference = "open" -> null
+        }
+
+      - cpu_options {
+          - core_count       = 1 -> null
+          - threads_per_core = 2 -> null
+            # (1 unchanged attribute hidden)
+        }
+
+      - credit_specification {
+          - cpu_credits = "unlimited" -> null
+        }
+
+      - enclave_options {
+          - enabled = false -> null
+        }
+
+      - maintenance_options {
+          - auto_recovery = "default" -> null
+        }
+
+      - metadata_options {
+          - http_endpoint               = "enabled" -> null
+          - http_protocol_ipv6          = "disabled" -> null
+          - http_put_response_hop_limit = 2 -> null
+          - http_tokens                 = "required" -> null
+          - instance_metadata_tags      = "disabled" -> null
+        }
+
+      - private_dns_name_options {
+          - enable_resource_name_dns_a_record    = false -> null
+          - enable_resource_name_dns_aaaa_record = false -> null
+          - hostname_type                        = "ip-name" -> null
+        }
+
+      - root_block_device {
+          - delete_on_termination = true -> null
+          - device_name           = "/dev/xvda" -> null
+          - encrypted             = false -> null
+          - iops                  = 3000 -> null
+          - tags                  = {
+              - "Course"      = "ACS730"
+              - "Environment" = "prod"
+              - "Lab"         = "assignment1"
+              - "Owner"       = "dajimoko"
+            } -> null
+          - tags_all              = {
+              - "Course"      = "ACS730"
+              - "Environment" = "prod"
+              - "Lab"         = "assignment1"
+              - "Owner"       = "dajimoko"
+            } -> null
+          - throughput            = 125 -> null
+          - volume_id             = "vol-0d21d3aaa20a91183" -> null
+          - volume_size           = 8 -> null
+          - volume_type           = "gp3" -> null
+            # (1 unchanged attribute hidden)
+        }
+    }
+
+  # module.app.aws_internet_gateway.main will be destroyed
+  - resource "aws_internet_gateway" "main" {
+      - arn      = "arn:aws:ec2:us-east-1:656614606275:internet-gateway/igw-0311c62e245412492" -> null
+      - id       = "igw-0311c62e245412492" -> null
+      - owner_id = "656614606275" -> null
+      - tags     = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-prod-igw"
+        } -> null
+      - tags_all = {
+          - "Course"      = "ACS730"
+          - "Environment" = "prod"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-prod-igw"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id   = "vpc-04bc7b62f5a069620" -> null
+    }
+
+  # module.app.aws_route_table.public will be destroyed
+  - resource "aws_route_table" "public" {
+      - arn              = "arn:aws:ec2:us-east-1:656614606275:route-table/rtb-0efa0240203b548ef" -> null
+      - id               = "rtb-0efa0240203b548ef" -> null
+      - owner_id         = "656614606275" -> null
+      - propagating_vgws = [] -> null
+      - route            = [
+          - {
+              - cidr_block                 = "0.0.0.0/0"
+              - gateway_id                 = "igw-0311c62e245412492"
+                # (11 unchanged attributes hidden)
+            },
+        ] -> null
+      - tags             = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-prod-public-rt"
+        } -> null
+      - tags_all         = {
+          - "Course"      = "ACS730"
+          - "Environment" = "prod"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-prod-public-rt"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id           = "vpc-04bc7b62f5a069620" -> null
+    }
+
+  # module.app.aws_route_table_association.public["a"] will be destroyed
+  - resource "aws_route_table_association" "public" {
+      - id             = "rtbassoc-04246a2bc52c4364d" -> null
+      - route_table_id = "rtb-0efa0240203b548ef" -> null
+      - subnet_id      = "subnet-00423341882cf125b" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # module.app.aws_route_table_association.public["b"] will be destroyed
+  - resource "aws_route_table_association" "public" {
+      - id             = "rtbassoc-0bfb9d9adb214e2dd" -> null
+      - route_table_id = "rtb-0efa0240203b548ef" -> null
+      - subnet_id      = "subnet-00501b47ec3758861" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # module.app.aws_security_group.web will be destroyed
+  - resource "aws_security_group" "web" {
+      - arn                    = "arn:aws:ec2:us-east-1:656614606275:security-group/sg-0f06f3410eca5b279" -> null
+      - description            = "Web ingress for ACS730 lab 5" -> null
+      - egress                 = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "All outbound"
+              - from_port        = 0
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "-1"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 0
+            },
+        ] -> null
+      - id                     = "sg-0f06f3410eca5b279" -> null
+      - ingress                = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "HTTP from anywhere"
+              - from_port        = 80
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "tcp"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 80
+            },
+        ] -> null
+      - name                   = "acs730-lab5-dajimoko-prod-web" -> null
+      - owner_id               = "656614606275" -> null
+      - revoke_rules_on_delete = false -> null
+      - tags                   = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-prod-web-sg"
+        } -> null
+      - tags_all               = {
+          - "Course"      = "ACS730"
+          - "Environment" = "prod"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-prod-web-sg"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id                 = "vpc-04bc7b62f5a069620" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # module.app.aws_subnet.public["a"] will be destroyed
+  - resource "aws_subnet" "public" {
+      - arn                                            = "arn:aws:ec2:us-east-1:656614606275:subnet/subnet-00423341882cf125b" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "us-east-1a" -> null
+      - availability_zone_id                           = "use1-az4" -> null
+      - cidr_block                                     = "10.44.1.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-00423341882cf125b" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = true -> null
+      - owner_id                                       = "656614606275" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - tags                                           = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-prod-public-a"
+        } -> null
+      - tags_all                                       = {
+          - "Course"      = "ACS730"
+          - "Environment" = "prod"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-prod-public-a"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id                                         = "vpc-04bc7b62f5a069620" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # module.app.aws_subnet.public["b"] will be destroyed
+  - resource "aws_subnet" "public" {
+      - arn                                            = "arn:aws:ec2:us-east-1:656614606275:subnet/subnet-00501b47ec3758861" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "us-east-1b" -> null
+      - availability_zone_id                           = "use1-az6" -> null
+      - cidr_block                                     = "10.44.2.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-00501b47ec3758861" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = true -> null
+      - owner_id                                       = "656614606275" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - tags                                           = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-prod-public-b"
+        } -> null
+      - tags_all                                       = {
+          - "Course"      = "ACS730"
+          - "Environment" = "prod"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-prod-public-b"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id                                         = "vpc-04bc7b62f5a069620" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # module.app.aws_vpc.main will be destroyed
+  - resource "aws_vpc" "main" {
+      - arn                                  = "arn:aws:ec2:us-east-1:656614606275:vpc/vpc-04bc7b62f5a069620" -> null
+      - assign_generated_ipv6_cidr_block     = false -> null
+      - cidr_block                           = "10.44.0.0/16" -> null
+      - default_network_acl_id               = "acl-0b6178247d62db168" -> null
+      - default_route_table_id               = "rtb-090067c206e4b5528" -> null
+      - default_security_group_id            = "sg-0af5b31de41421c1e" -> null
+      - dhcp_options_id                      = "dopt-01da61d13a67f3e1c" -> null
+      - enable_dns_hostnames                 = true -> null
+      - enable_dns_support                   = true -> null
+      - enable_network_address_usage_metrics = false -> null
+      - id                                   = "vpc-04bc7b62f5a069620" -> null
+      - instance_tenancy                     = "default" -> null
+      - ipv6_netmask_length                  = 0 -> null
+      - main_route_table_id                  = "rtb-090067c206e4b5528" -> null
+      - owner_id                             = "656614606275" -> null
+      - tags                                 = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-prod-vpc"
+        } -> null
+      - tags_all                             = {
+          - "Course"      = "ACS730"
+          - "Environment" = "prod"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-prod-vpc"
+          - "Owner"       = "dajimoko"
+        } -> null
+        # (4 unchanged attributes hidden)
+    }
+
+Plan: 0 to add, 0 to change, 10 to destroy.
+
+Changes to Outputs:
+  - vpc_id  = "vpc-04bc7b62f5a069620" -> null
+  - web_url = "http://23.20.220.201/" -> null
+module.app.aws_cloudwatch_metric_alarm.cpu: Destroying... [id=acs730-lab5-dajimoko-prod-cpu-high]
+module.app.aws_cloudwatch_metric_alarm.cpu: Destruction complete after 0s
+module.app.aws_instance.web: Destroying... [id=i-06472a7d490c57604]
+module.app.aws_instance.web: Still destroying... [id=i-06472a7d490c57604, 10s elapsed]
+module.app.aws_instance.web: Still destroying... [id=i-06472a7d490c57604, 20s elapsed]
+module.app.aws_instance.web: Destruction complete after 30s
+module.app.aws_route_table_association.public["b"]: Destroying... [id=rtbassoc-0bfb9d9adb214e2dd]
+module.app.aws_route_table_association.public["a"]: Destroying... [id=rtbassoc-04246a2bc52c4364d]
+module.app.aws_security_group.web: Destroying... [id=sg-0f06f3410eca5b279]
+module.app.aws_route_table_association.public["a"]: Destruction complete after 1s
+module.app.aws_route_table_association.public["b"]: Destruction complete after 1s
+module.app.aws_route_table.public: Destroying... [id=rtb-0efa0240203b548ef]
+module.app.aws_subnet.public["b"]: Destroying... [id=subnet-00501b47ec3758861]
+module.app.aws_subnet.public["a"]: Destroying... [id=subnet-00423341882cf125b]
+module.app.aws_security_group.web: Destruction complete after 1s
+module.app.aws_route_table.public: Destruction complete after 0s
+module.app.aws_internet_gateway.main: Destroying... [id=igw-0311c62e245412492]
+module.app.aws_subnet.public["b"]: Destruction complete after 0s
+module.app.aws_subnet.public["a"]: Destruction complete after 0s
+module.app.aws_internet_gateway.main: Destruction complete after 1s
+module.app.aws_vpc.main: Destroying... [id=vpc-04bc7b62f5a069620]
+module.app.aws_vpc.main: Destruction complete after 0s
+
+Destroy complete! Resources: 10 destroyed.
+module.app.data.aws_ssm_parameter.db_password: Reading...
+module.app.data.aws_availability_zones.available: Reading...
+module.app.data.aws_ami.al2023[0]: Reading...
+module.app.data.aws_region.current: Reading...
+module.app.aws_vpc.main: Refreshing state... [id=vpc-07cc3a6827b311d5b]
+module.app.data.aws_region.current: Read complete after 0s [id=us-east-1]
+module.app.data.aws_availability_zones.available: Read complete after 0s [id=us-east-1]
+module.app.data.aws_ssm_parameter.db_password: Read complete after 0s [id=/assignment1/staging/db_password]
+module.app.aws_subnet.public["a"]: Refreshing state... [id=subnet-046d0476751737c3d]
+module.app.aws_security_group.web: Refreshing state... [id=sg-0402770e0da9e5eb1]
+module.app.aws_internet_gateway.main: Refreshing state... [id=igw-0b6260d38855db9c5]
+module.app.aws_subnet.public["b"]: Refreshing state... [id=subnet-0102bd506b90b7de2]
+module.app.data.aws_ami.al2023[0]: Read complete after 1s [id=ami-02771ddfb8e749b97]
+module.app.aws_route_table.public: Refreshing state... [id=rtb-0a18361090d3f6d59]
+module.app.aws_route_table_association.public["a"]: Refreshing state... [id=rtbassoc-0e03fa3b9b2b735b1]
+module.app.aws_route_table_association.public["b"]: Refreshing state... [id=rtbassoc-0b39d642a6fe7de15]
+module.app.aws_instance.web: Refreshing state... [id=i-0dcfa299298c7e941]
+module.app.aws_cloudwatch_metric_alarm.cpu: Refreshing state... [id=acs730-lab5-dajimoko-staging-cpu-high]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  - destroy
+
+Terraform will perform the following actions:
+
+  # module.app.aws_cloudwatch_metric_alarm.cpu will be destroyed
+  - resource "aws_cloudwatch_metric_alarm" "cpu" {
+      - actions_enabled                       = true -> null
+      - alarm_actions                         = [] -> null
+      - alarm_description                     = "High CPU on the web server" -> null
+      - alarm_name                            = "acs730-lab5-dajimoko-staging-cpu-high" -> null
+      - arn                                   = "arn:aws:cloudwatch:us-east-1:656614606275:alarm:acs730-lab5-dajimoko-staging-cpu-high" -> null
+      - comparison_operator                   = "GreaterThanThreshold" -> null
+      - datapoints_to_alarm                   = 0 -> null
+      - dimensions                            = {
+          - "InstanceId" = "i-0dcfa299298c7e941"
+        } -> null
+      - evaluation_periods                    = 1 -> null
+      - id                                    = "acs730-lab5-dajimoko-staging-cpu-high" -> null
+      - insufficient_data_actions             = [] -> null
+      - metric_name                           = "CPUUtilization" -> null
+      - namespace                             = "AWS/EC2" -> null
+      - ok_actions                            = [] -> null
+      - period                                = 300 -> null
+      - statistic                             = "Average" -> null
+      - tags                                  = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+        } -> null
+      - tags_all                              = {
+          - "Course"      = "ACS730"
+          - "Environment" = "staging"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - threshold                             = 75 -> null
+      - treat_missing_data                    = "missing" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # module.app.aws_instance.web will be destroyed
+  - resource "aws_instance" "web" {
+      - ami                                  = "ami-02771ddfb8e749b97" -> null
+      - arn                                  = "arn:aws:ec2:us-east-1:656614606275:instance/i-0dcfa299298c7e941" -> null
+      - associate_public_ip_address          = true -> null
+      - availability_zone                    = "us-east-1a" -> null
+      - cpu_core_count                       = 1 -> null
+      - cpu_threads_per_core                 = 2 -> null
+      - disable_api_stop                     = false -> null
+      - disable_api_termination              = false -> null
+      - ebs_optimized                        = false -> null
+      - get_password_data                    = false -> null
+      - hibernation                          = false -> null
+      - id                                   = "i-0dcfa299298c7e941" -> null
+      - instance_initiated_shutdown_behavior = "stop" -> null
+      - instance_state                       = "running" -> null
+      - instance_type                        = "t3.micro" -> null
+      - ipv6_address_count                   = 0 -> null
+      - ipv6_addresses                       = [] -> null
+      - monitoring                           = false -> null
+      - placement_partition_number           = 0 -> null
+      - primary_network_interface_id         = "eni-0773f307f9255388f" -> null
+      - private_dns                          = "ip-10-43-1-141.ec2.internal" -> null
+      - private_ip                           = "10.43.1.141" -> null
+      - public_dns                           = "ec2-54-197-133-151.compute-1.amazonaws.com" -> null
+      - public_ip                            = "54.197.133.151" -> null
+      - secondary_private_ips                = [] -> null
+      - security_groups                      = [] -> null
+      - source_dest_check                    = true -> null
+      - subnet_id                            = "subnet-046d0476751737c3d" -> null
+      - tags                                 = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-staging-web"
+        } -> null
+      - tags_all                             = {
+          - "Course"      = "ACS730"
+          - "Environment" = "staging"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-staging-web"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - tenancy                              = "default" -> null
+      - user_data                            = "5a89a7e3f5ade664b5707b1f4985e61b0ee1e341" -> null
+      - user_data_replace_on_change          = false -> null
+      - vpc_security_group_ids               = [
+          - "sg-0402770e0da9e5eb1",
+        ] -> null
+        # (8 unchanged attributes hidden)
+
+      - capacity_reservation_specification {
+          - capacity_reservation_preference = "open" -> null
+        }
+
+      - cpu_options {
+          - core_count       = 1 -> null
+          - threads_per_core = 2 -> null
+            # (1 unchanged attribute hidden)
+        }
+
+      - credit_specification {
+          - cpu_credits = "unlimited" -> null
+        }
+
+      - enclave_options {
+          - enabled = false -> null
+        }
+
+      - maintenance_options {
+          - auto_recovery = "default" -> null
+        }
+
+      - metadata_options {
+          - http_endpoint               = "enabled" -> null
+          - http_protocol_ipv6          = "disabled" -> null
+          - http_put_response_hop_limit = 2 -> null
+          - http_tokens                 = "required" -> null
+          - instance_metadata_tags      = "disabled" -> null
+        }
+
+      - private_dns_name_options {
+          - enable_resource_name_dns_a_record    = false -> null
+          - enable_resource_name_dns_aaaa_record = false -> null
+          - hostname_type                        = "ip-name" -> null
+        }
+
+      - root_block_device {
+          - delete_on_termination = true -> null
+          - device_name           = "/dev/xvda" -> null
+          - encrypted             = false -> null
+          - iops                  = 3000 -> null
+          - tags                  = {
+              - "Course"      = "ACS730"
+              - "Environment" = "staging"
+              - "Lab"         = "assignment1"
+              - "Owner"       = "dajimoko"
+            } -> null
+          - tags_all              = {
+              - "Course"      = "ACS730"
+              - "Environment" = "staging"
+              - "Lab"         = "assignment1"
+              - "Owner"       = "dajimoko"
+            } -> null
+          - throughput            = 125 -> null
+          - volume_id             = "vol-0526227f04f7d2ff8" -> null
+          - volume_size           = 8 -> null
+          - volume_type           = "gp3" -> null
+            # (1 unchanged attribute hidden)
+        }
+    }
+
+  # module.app.aws_internet_gateway.main will be destroyed
+  - resource "aws_internet_gateway" "main" {
+      - arn      = "arn:aws:ec2:us-east-1:656614606275:internet-gateway/igw-0b6260d38855db9c5" -> null
+      - id       = "igw-0b6260d38855db9c5" -> null
+      - owner_id = "656614606275" -> null
+      - tags     = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-staging-igw"
+        } -> null
+      - tags_all = {
+          - "Course"      = "ACS730"
+          - "Environment" = "staging"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-staging-igw"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id   = "vpc-07cc3a6827b311d5b" -> null
+    }
+
+  # module.app.aws_route_table.public will be destroyed
+  - resource "aws_route_table" "public" {
+      - arn              = "arn:aws:ec2:us-east-1:656614606275:route-table/rtb-0a18361090d3f6d59" -> null
+      - id               = "rtb-0a18361090d3f6d59" -> null
+      - owner_id         = "656614606275" -> null
+      - propagating_vgws = [] -> null
+      - route            = [
+          - {
+              - cidr_block                 = "0.0.0.0/0"
+              - gateway_id                 = "igw-0b6260d38855db9c5"
+                # (11 unchanged attributes hidden)
+            },
+        ] -> null
+      - tags             = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-staging-public-rt"
+        } -> null
+      - tags_all         = {
+          - "Course"      = "ACS730"
+          - "Environment" = "staging"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-staging-public-rt"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id           = "vpc-07cc3a6827b311d5b" -> null
+    }
+
+  # module.app.aws_route_table_association.public["a"] will be destroyed
+  - resource "aws_route_table_association" "public" {
+      - id             = "rtbassoc-0e03fa3b9b2b735b1" -> null
+      - route_table_id = "rtb-0a18361090d3f6d59" -> null
+      - subnet_id      = "subnet-046d0476751737c3d" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # module.app.aws_route_table_association.public["b"] will be destroyed
+  - resource "aws_route_table_association" "public" {
+      - id             = "rtbassoc-0b39d642a6fe7de15" -> null
+      - route_table_id = "rtb-0a18361090d3f6d59" -> null
+      - subnet_id      = "subnet-0102bd506b90b7de2" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # module.app.aws_security_group.web will be destroyed
+  - resource "aws_security_group" "web" {
+      - arn                    = "arn:aws:ec2:us-east-1:656614606275:security-group/sg-0402770e0da9e5eb1" -> null
+      - description            = "Web ingress for ACS730 lab 5" -> null
+      - egress                 = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "All outbound"
+              - from_port        = 0
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "-1"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 0
+            },
+        ] -> null
+      - id                     = "sg-0402770e0da9e5eb1" -> null
+      - ingress                = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "HTTP from anywhere"
+              - from_port        = 80
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "tcp"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 80
+            },
+        ] -> null
+      - name                   = "acs730-lab5-dajimoko-staging-web" -> null
+      - owner_id               = "656614606275" -> null
+      - revoke_rules_on_delete = false -> null
+      - tags                   = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-staging-web-sg"
+        } -> null
+      - tags_all               = {
+          - "Course"      = "ACS730"
+          - "Environment" = "staging"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-staging-web-sg"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id                 = "vpc-07cc3a6827b311d5b" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # module.app.aws_subnet.public["a"] will be destroyed
+  - resource "aws_subnet" "public" {
+      - arn                                            = "arn:aws:ec2:us-east-1:656614606275:subnet/subnet-046d0476751737c3d" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "us-east-1a" -> null
+      - availability_zone_id                           = "use1-az4" -> null
+      - cidr_block                                     = "10.43.1.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-046d0476751737c3d" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = true -> null
+      - owner_id                                       = "656614606275" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - tags                                           = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-staging-public-a"
+        } -> null
+      - tags_all                                       = {
+          - "Course"      = "ACS730"
+          - "Environment" = "staging"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-staging-public-a"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id                                         = "vpc-07cc3a6827b311d5b" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # module.app.aws_subnet.public["b"] will be destroyed
+  - resource "aws_subnet" "public" {
+      - arn                                            = "arn:aws:ec2:us-east-1:656614606275:subnet/subnet-0102bd506b90b7de2" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "us-east-1b" -> null
+      - availability_zone_id                           = "use1-az6" -> null
+      - cidr_block                                     = "10.43.2.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-0102bd506b90b7de2" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = true -> null
+      - owner_id                                       = "656614606275" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - tags                                           = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-staging-public-b"
+        } -> null
+      - tags_all                                       = {
+          - "Course"      = "ACS730"
+          - "Environment" = "staging"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-staging-public-b"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id                                         = "vpc-07cc3a6827b311d5b" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # module.app.aws_vpc.main will be destroyed
+  - resource "aws_vpc" "main" {
+      - arn                                  = "arn:aws:ec2:us-east-1:656614606275:vpc/vpc-07cc3a6827b311d5b" -> null
+      - assign_generated_ipv6_cidr_block     = false -> null
+      - cidr_block                           = "10.43.0.0/16" -> null
+      - default_network_acl_id               = "acl-093ccc97c0e1c8499" -> null
+      - default_route_table_id               = "rtb-031368d9a06443747" -> null
+      - default_security_group_id            = "sg-03da8fd33e7f3c7bf" -> null
+      - dhcp_options_id                      = "dopt-01da61d13a67f3e1c" -> null
+      - enable_dns_hostnames                 = true -> null
+      - enable_dns_support                   = true -> null
+      - enable_network_address_usage_metrics = false -> null
+      - id                                   = "vpc-07cc3a6827b311d5b" -> null
+      - instance_tenancy                     = "default" -> null
+      - ipv6_netmask_length                  = 0 -> null
+      - main_route_table_id                  = "rtb-031368d9a06443747" -> null
+      - owner_id                             = "656614606275" -> null
+      - tags                                 = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-staging-vpc"
+        } -> null
+      - tags_all                             = {
+          - "Course"      = "ACS730"
+          - "Environment" = "staging"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-staging-vpc"
+          - "Owner"       = "dajimoko"
+        } -> null
+        # (4 unchanged attributes hidden)
+    }
+
+Plan: 0 to add, 0 to change, 10 to destroy.
+
+Changes to Outputs:
+  - vpc_id  = "vpc-07cc3a6827b311d5b" -> null
+  - web_url = "http://54.197.133.151/" -> null
+module.app.aws_cloudwatch_metric_alarm.cpu: Destroying... [id=acs730-lab5-dajimoko-staging-cpu-high]
+module.app.aws_cloudwatch_metric_alarm.cpu: Destruction complete after 0s
+module.app.aws_instance.web: Destroying... [id=i-0dcfa299298c7e941]
+module.app.aws_instance.web: Still destroying... [id=i-0dcfa299298c7e941, 10s elapsed]
+module.app.aws_instance.web: Still destroying... [id=i-0dcfa299298c7e941, 20s elapsed]
+module.app.aws_instance.web: Destruction complete after 30s
+module.app.aws_route_table_association.public["b"]: Destroying... [id=rtbassoc-0b39d642a6fe7de15]
+module.app.aws_route_table_association.public["a"]: Destroying... [id=rtbassoc-0e03fa3b9b2b735b1]
+module.app.aws_security_group.web: Destroying... [id=sg-0402770e0da9e5eb1]
+module.app.aws_route_table_association.public["a"]: Destruction complete after 1s
+module.app.aws_route_table_association.public["b"]: Destruction complete after 1s
+module.app.aws_subnet.public["b"]: Destroying... [id=subnet-0102bd506b90b7de2]
+module.app.aws_subnet.public["a"]: Destroying... [id=subnet-046d0476751737c3d]
+module.app.aws_route_table.public: Destroying... [id=rtb-0a18361090d3f6d59]
+module.app.aws_subnet.public["b"]: Destruction complete after 0s
+module.app.aws_route_table.public: Destruction complete after 0s
+module.app.aws_internet_gateway.main: Destroying... [id=igw-0b6260d38855db9c5]
+module.app.aws_security_group.web: Destruction complete after 1s
+module.app.aws_subnet.public["a"]: Destruction complete after 0s
+module.app.aws_internet_gateway.main: Destruction complete after 0s
+module.app.aws_vpc.main: Destroying... [id=vpc-07cc3a6827b311d5b]
+module.app.aws_vpc.main: Destruction complete after 1s
+
+Destroy complete! Resources: 10 destroyed.
+module.app.data.aws_ami.al2023[0]: Reading...
+module.app.data.aws_region.current: Reading...
+module.app.data.aws_availability_zones.available: Reading...
+module.app.aws_vpc.main: Refreshing state... [id=vpc-073e0a3ea2c4cbaba]
+module.app.data.aws_region.current: Read complete after 0s [id=us-east-1]
+module.app.data.aws_ssm_parameter.db_password: Reading...
+module.app.data.aws_ssm_parameter.db_password: Read complete after 0s [id=/assignment1/dev/db_password]
+module.app.data.aws_availability_zones.available: Read complete after 0s [id=us-east-1]
+module.app.data.aws_ami.al2023[0]: Read complete after 0s [id=ami-02771ddfb8e749b97]
+module.app.aws_security_group.web: Refreshing state... [id=sg-057f19db5a5d9f8f0]
+module.app.aws_subnet.public["a"]: Refreshing state... [id=subnet-08aa2673667dbe593]
+module.app.aws_internet_gateway.main: Refreshing state... [id=igw-036405cac554573b1]
+module.app.aws_subnet.public["b"]: Refreshing state... [id=subnet-074b0cd0a5dc9f6db]
+module.app.aws_route_table.public: Refreshing state... [id=rtb-0e2838742aadb1844]
+module.app.aws_route_table_association.public["b"]: Refreshing state... [id=rtbassoc-04e587e4bc917d4ff]
+module.app.aws_route_table_association.public["a"]: Refreshing state... [id=rtbassoc-0d9ad0b4f35de8634]
+module.app.aws_instance.web: Refreshing state... [id=i-0e8abf88760b8c7cd]
+module.app.aws_cloudwatch_metric_alarm.cpu: Refreshing state... [id=acs730-lab5-dajimoko-dev-cpu-high]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  - destroy
+
+Terraform will perform the following actions:
+
+  # module.app.aws_cloudwatch_metric_alarm.cpu will be destroyed
+  - resource "aws_cloudwatch_metric_alarm" "cpu" {
+      - actions_enabled                       = true -> null
+      - alarm_actions                         = [] -> null
+      - alarm_description                     = "High CPU on the web server" -> null
+      - alarm_name                            = "acs730-lab5-dajimoko-dev-cpu-high" -> null
+      - arn                                   = "arn:aws:cloudwatch:us-east-1:656614606275:alarm:acs730-lab5-dajimoko-dev-cpu-high" -> null
+      - comparison_operator                   = "GreaterThanThreshold" -> null
+      - datapoints_to_alarm                   = 0 -> null
+      - dimensions                            = {
+          - "InstanceId" = "i-0e8abf88760b8c7cd"
+        } -> null
+      - evaluation_periods                    = 1 -> null
+      - id                                    = "acs730-lab5-dajimoko-dev-cpu-high" -> null
+      - insufficient_data_actions             = [] -> null
+      - metric_name                           = "CPUUtilization" -> null
+      - namespace                             = "AWS/EC2" -> null
+      - ok_actions                            = [] -> null
+      - period                                = 300 -> null
+      - statistic                             = "Average" -> null
+      - tags                                  = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+        } -> null
+      - tags_all                              = {
+          - "Course"      = "ACS730"
+          - "Environment" = "dev"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - threshold                             = 80 -> null
+      - treat_missing_data                    = "missing" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # module.app.aws_instance.web will be destroyed
+  - resource "aws_instance" "web" {
+      - ami                                  = "ami-02771ddfb8e749b97" -> null
+      - arn                                  = "arn:aws:ec2:us-east-1:656614606275:instance/i-0e8abf88760b8c7cd" -> null
+      - associate_public_ip_address          = true -> null
+      - availability_zone                    = "us-east-1a" -> null
+      - cpu_core_count                       = 1 -> null
+      - cpu_threads_per_core                 = 2 -> null
+      - disable_api_stop                     = false -> null
+      - disable_api_termination              = false -> null
+      - ebs_optimized                        = false -> null
+      - get_password_data                    = false -> null
+      - hibernation                          = false -> null
+      - id                                   = "i-0e8abf88760b8c7cd" -> null
+      - instance_initiated_shutdown_behavior = "stop" -> null
+      - instance_state                       = "running" -> null
+      - instance_type                        = "t3.micro" -> null
+      - ipv6_address_count                   = 0 -> null
+      - ipv6_addresses                       = [] -> null
+      - monitoring                           = false -> null
+      - placement_partition_number           = 0 -> null
+      - primary_network_interface_id         = "eni-02930acaf3320c4fa" -> null
+      - private_dns                          = "ip-10-42-1-157.ec2.internal" -> null
+      - private_ip                           = "10.42.1.157" -> null
+      - public_dns                           = "ec2-52-90-155-246.compute-1.amazonaws.com" -> null
+      - public_ip                            = "52.90.155.246" -> null
+      - secondary_private_ips                = [] -> null
+      - security_groups                      = [] -> null
+      - source_dest_check                    = true -> null
+      - subnet_id                            = "subnet-08aa2673667dbe593" -> null
+      - tags                                 = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-dev-web"
+        } -> null
+      - tags_all                             = {
+          - "Course"      = "ACS730"
+          - "Environment" = "dev"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-dev-web"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - tenancy                              = "default" -> null
+      - user_data                            = "67be3390c24e1b7aa66b74749b55255cfa0867c3" -> null
+      - user_data_replace_on_change          = false -> null
+      - vpc_security_group_ids               = [
+          - "sg-057f19db5a5d9f8f0",
+        ] -> null
+        # (8 unchanged attributes hidden)
+
+      - capacity_reservation_specification {
+          - capacity_reservation_preference = "open" -> null
+        }
+
+      - cpu_options {
+          - core_count       = 1 -> null
+          - threads_per_core = 2 -> null
+            # (1 unchanged attribute hidden)
+        }
+
+      - credit_specification {
+          - cpu_credits = "unlimited" -> null
+        }
+
+      - enclave_options {
+          - enabled = false -> null
+        }
+
+      - maintenance_options {
+          - auto_recovery = "default" -> null
+        }
+
+      - metadata_options {
+          - http_endpoint               = "enabled" -> null
+          - http_protocol_ipv6          = "disabled" -> null
+          - http_put_response_hop_limit = 2 -> null
+          - http_tokens                 = "required" -> null
+          - instance_metadata_tags      = "disabled" -> null
+        }
+
+      - private_dns_name_options {
+          - enable_resource_name_dns_a_record    = false -> null
+          - enable_resource_name_dns_aaaa_record = false -> null
+          - hostname_type                        = "ip-name" -> null
+        }
+
+      - root_block_device {
+          - delete_on_termination = true -> null
+          - device_name           = "/dev/xvda" -> null
+          - encrypted             = false -> null
+          - iops                  = 3000 -> null
+          - tags                  = {
+              - "Course"      = "ACS730"
+              - "Environment" = "dev"
+              - "Lab"         = "assignment1"
+              - "Owner"       = "dajimoko"
+            } -> null
+          - tags_all              = {
+              - "Course"      = "ACS730"
+              - "Environment" = "dev"
+              - "Lab"         = "assignment1"
+              - "Owner"       = "dajimoko"
+            } -> null
+          - throughput            = 125 -> null
+          - volume_id             = "vol-078711edc032d20fd" -> null
+          - volume_size           = 8 -> null
+          - volume_type           = "gp3" -> null
+            # (1 unchanged attribute hidden)
+        }
+    }
+
+  # module.app.aws_internet_gateway.main will be destroyed
+  - resource "aws_internet_gateway" "main" {
+      - arn      = "arn:aws:ec2:us-east-1:656614606275:internet-gateway/igw-036405cac554573b1" -> null
+      - id       = "igw-036405cac554573b1" -> null
+      - owner_id = "656614606275" -> null
+      - tags     = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-dev-igw"
+        } -> null
+      - tags_all = {
+          - "Course"      = "ACS730"
+          - "Environment" = "dev"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-dev-igw"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id   = "vpc-073e0a3ea2c4cbaba" -> null
+    }
+
+  # module.app.aws_route_table.public will be destroyed
+  - resource "aws_route_table" "public" {
+      - arn              = "arn:aws:ec2:us-east-1:656614606275:route-table/rtb-0e2838742aadb1844" -> null
+      - id               = "rtb-0e2838742aadb1844" -> null
+      - owner_id         = "656614606275" -> null
+      - propagating_vgws = [] -> null
+      - route            = [
+          - {
+              - cidr_block                 = "0.0.0.0/0"
+              - gateway_id                 = "igw-036405cac554573b1"
+                # (11 unchanged attributes hidden)
+            },
+        ] -> null
+      - tags             = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-dev-public-rt"
+        } -> null
+      - tags_all         = {
+          - "Course"      = "ACS730"
+          - "Environment" = "dev"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-dev-public-rt"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id           = "vpc-073e0a3ea2c4cbaba" -> null
+    }
+
+  # module.app.aws_route_table_association.public["a"] will be destroyed
+  - resource "aws_route_table_association" "public" {
+      - id             = "rtbassoc-0d9ad0b4f35de8634" -> null
+      - route_table_id = "rtb-0e2838742aadb1844" -> null
+      - subnet_id      = "subnet-08aa2673667dbe593" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # module.app.aws_route_table_association.public["b"] will be destroyed
+  - resource "aws_route_table_association" "public" {
+      - id             = "rtbassoc-04e587e4bc917d4ff" -> null
+      - route_table_id = "rtb-0e2838742aadb1844" -> null
+      - subnet_id      = "subnet-074b0cd0a5dc9f6db" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # module.app.aws_security_group.web will be destroyed
+  - resource "aws_security_group" "web" {
+      - arn                    = "arn:aws:ec2:us-east-1:656614606275:security-group/sg-057f19db5a5d9f8f0" -> null
+      - description            = "Web ingress for ACS730 lab 5" -> null
+      - egress                 = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "All outbound"
+              - from_port        = 0
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "-1"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 0
+            },
+        ] -> null
+      - id                     = "sg-057f19db5a5d9f8f0" -> null
+      - ingress                = [
+          - {
+              - cidr_blocks      = [
+                  - "0.0.0.0/0",
+                ]
+              - description      = "HTTP from anywhere"
+              - from_port        = 80
+              - ipv6_cidr_blocks = []
+              - prefix_list_ids  = []
+              - protocol         = "tcp"
+              - security_groups  = []
+              - self             = false
+              - to_port          = 80
+            },
+        ] -> null
+      - name                   = "acs730-lab5-dajimoko-dev-web" -> null
+      - owner_id               = "656614606275" -> null
+      - revoke_rules_on_delete = false -> null
+      - tags                   = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-dev-web-sg"
+        } -> null
+      - tags_all               = {
+          - "Course"      = "ACS730"
+          - "Environment" = "dev"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-dev-web-sg"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id                 = "vpc-073e0a3ea2c4cbaba" -> null
+        # (1 unchanged attribute hidden)
+    }
+
+  # module.app.aws_subnet.public["a"] will be destroyed
+  - resource "aws_subnet" "public" {
+      - arn                                            = "arn:aws:ec2:us-east-1:656614606275:subnet/subnet-08aa2673667dbe593" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "us-east-1a" -> null
+      - availability_zone_id                           = "use1-az4" -> null
+      - cidr_block                                     = "10.42.1.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-08aa2673667dbe593" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = true -> null
+      - owner_id                                       = "656614606275" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - tags                                           = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-dev-public-a"
+        } -> null
+      - tags_all                                       = {
+          - "Course"      = "ACS730"
+          - "Environment" = "dev"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-dev-public-a"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id                                         = "vpc-073e0a3ea2c4cbaba" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # module.app.aws_subnet.public["b"] will be destroyed
+  - resource "aws_subnet" "public" {
+      - arn                                            = "arn:aws:ec2:us-east-1:656614606275:subnet/subnet-074b0cd0a5dc9f6db" -> null
+      - assign_ipv6_address_on_creation                = false -> null
+      - availability_zone                              = "us-east-1b" -> null
+      - availability_zone_id                           = "use1-az6" -> null
+      - cidr_block                                     = "10.42.2.0/24" -> null
+      - enable_dns64                                   = false -> null
+      - enable_lni_at_device_index                     = 0 -> null
+      - enable_resource_name_dns_a_record_on_launch    = false -> null
+      - enable_resource_name_dns_aaaa_record_on_launch = false -> null
+      - id                                             = "subnet-074b0cd0a5dc9f6db" -> null
+      - ipv6_native                                    = false -> null
+      - map_customer_owned_ip_on_launch                = false -> null
+      - map_public_ip_on_launch                        = true -> null
+      - owner_id                                       = "656614606275" -> null
+      - private_dns_hostname_type_on_launch            = "ip-name" -> null
+      - tags                                           = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-dev-public-b"
+        } -> null
+      - tags_all                                       = {
+          - "Course"      = "ACS730"
+          - "Environment" = "dev"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-dev-public-b"
+          - "Owner"       = "dajimoko"
+        } -> null
+      - vpc_id                                         = "vpc-073e0a3ea2c4cbaba" -> null
+        # (4 unchanged attributes hidden)
+    }
+
+  # module.app.aws_vpc.main will be destroyed
+  - resource "aws_vpc" "main" {
+      - arn                                  = "arn:aws:ec2:us-east-1:656614606275:vpc/vpc-073e0a3ea2c4cbaba" -> null
+      - assign_generated_ipv6_cidr_block     = false -> null
+      - cidr_block                           = "10.42.0.0/16" -> null
+      - default_network_acl_id               = "acl-08d606a6be3d80b94" -> null
+      - default_route_table_id               = "rtb-03044b460856ee738" -> null
+      - default_security_group_id            = "sg-048999d8c2ac951cd" -> null
+      - dhcp_options_id                      = "dopt-01da61d13a67f3e1c" -> null
+      - enable_dns_hostnames                 = true -> null
+      - enable_dns_support                   = true -> null
+      - enable_network_address_usage_metrics = false -> null
+      - id                                   = "vpc-073e0a3ea2c4cbaba" -> null
+      - instance_tenancy                     = "default" -> null
+      - ipv6_netmask_length                  = 0 -> null
+      - main_route_table_id                  = "rtb-03044b460856ee738" -> null
+      - owner_id                             = "656614606275" -> null
+      - tags                                 = {
+          - "Lab"     = "assignment1"
+          - "Managed" = "terraform"
+          - "Name"    = "acs730-lab5-dajimoko-dev-vpc"
+        } -> null
+      - tags_all                             = {
+          - "Course"      = "ACS730"
+          - "Environment" = "dev"
+          - "Lab"         = "assignment1"
+          - "Managed"     = "terraform"
+          - "Name"        = "acs730-lab5-dajimoko-dev-vpc"
+          - "Owner"       = "dajimoko"
+        } -> null
+        # (4 unchanged attributes hidden)
+    }
+
+Plan: 0 to add, 0 to change, 10 to destroy.
+
+Changes to Outputs:
+  - vpc_id  = "vpc-073e0a3ea2c4cbaba" -> null
+  - web_url = "http://52.90.155.246/" -> null
+module.app.aws_cloudwatch_metric_alarm.cpu: Destroying... [id=acs730-lab5-dajimoko-dev-cpu-high]
+module.app.aws_cloudwatch_metric_alarm.cpu: Destruction complete after 0s
+module.app.aws_instance.web: Destroying... [id=i-0e8abf88760b8c7cd]
+module.app.aws_instance.web: Still destroying... [id=i-0e8abf88760b8c7cd, 10s elapsed]
+module.app.aws_instance.web: Still destroying... [id=i-0e8abf88760b8c7cd, 20s elapsed]
+module.app.aws_instance.web: Still destroying... [id=i-0e8abf88760b8c7cd, 30s elapsed]
+module.app.aws_instance.web: Destruction complete after 30s
+module.app.aws_route_table_association.public["a"]: Destroying... [id=rtbassoc-0d9ad0b4f35de8634]
+module.app.aws_security_group.web: Destroying... [id=sg-057f19db5a5d9f8f0]
+module.app.aws_route_table_association.public["b"]: Destroying... [id=rtbassoc-04e587e4bc917d4ff]
+module.app.aws_route_table_association.public["b"]: Destruction complete after 1s
+module.app.aws_route_table_association.public["a"]: Destruction complete after 1s
+module.app.aws_subnet.public["b"]: Destroying... [id=subnet-074b0cd0a5dc9f6db]
+module.app.aws_route_table.public: Destroying... [id=rtb-0e2838742aadb1844]
+module.app.aws_subnet.public["a"]: Destroying... [id=subnet-08aa2673667dbe593]
+module.app.aws_security_group.web: Destruction complete after 1s
+module.app.aws_route_table.public: Destruction complete after 0s
+module.app.aws_subnet.public["a"]: Destruction complete after 0s
+module.app.aws_internet_gateway.main: Destroying... [id=igw-036405cac554573b1]
+module.app.aws_subnet.public["b"]: Destruction complete after 0s
+module.app.aws_internet_gateway.main: Destruction complete after 1s
+module.app.aws_vpc.main: Destroying... [id=vpc-073e0a3ea2c4cbaba]
+module.app.aws_vpc.main: Destruction complete after 0s
+
+Destroy complete! Resources: 10 destroyed.
