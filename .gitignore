@@ -8,3 +8,8 @@
 crash.log
 credentials
 tfplan
+
+.terraform/
+*.tfstate*
+*.tfvars
+*.tfplan
