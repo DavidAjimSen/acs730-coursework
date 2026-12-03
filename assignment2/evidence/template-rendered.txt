@@ -1,0 +1,3 @@
+i-0c36d1f80999f886b | CHANGED | rc=0 >>
+<h1>Assignment 2</h1>
+<p>Configured by Ansible on ip-172-31-28-112</p>

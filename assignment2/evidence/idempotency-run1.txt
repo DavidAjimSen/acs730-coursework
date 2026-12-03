@@ -1,0 +1,21 @@
+
+PLAY [role_web] ****************************************************************
+
+TASK [Gathering Facts] *********************************************************
+ok: [i-0c36d1f80999f886b]
+
+TASK [webserver : Install nginx] ***********************************************
+changed: [i-0c36d1f80999f886b]
+
+TASK [webserver : Deploy index page] *******************************************
+changed: [i-0c36d1f80999f886b]
+
+TASK [webserver : Enable and start nginx] **************************************
+changed: [i-0c36d1f80999f886b]
+
+RUNNING HANDLER [webserver : Reload nginx] *************************************
+changed: [i-0c36d1f80999f886b]
+
+PLAY RECAP *********************************************************************
+i-0c36d1f80999f886b        : ok=5    changed=4    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+
