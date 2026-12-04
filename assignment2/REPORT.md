@@ -18,12 +18,14 @@ Measurements were recorded from instance launch intil the webserver returned an 
 (in boot-to-ready-ansible.tx, boot-to-ready-golden.txt, 
 also two further timing files for ansible and golden)
 
-	  Approach | Launch Start | First HTTP Response | Total Time to Ready |
+
+	Approach	| 	Launch Start	|	Total Time to Ready
+
+Terraform+Ansible	| 2026-12-03T23:29:26   |	104s
+
+packer			| 2026-12-03T23:29:26	|	24s
 
 
-Terraform 
-
-Packer    
-
-The Packer golden ami booted and served traffic in _ seconds because packages, servie enablement, and configuration were already baked in, 
-whereas the Terraform + Ansible flow takes _ seconds due to dynamic inventory/connection setuppackage installation, template rednering and service configuration at runtime
+The Packer golden ami booted and served traffic in 24s seconds because packages, servie enablement, and configuration were already baked in, 
+whereas the Terraform + Ansible flow takes 104s seconds due to dynamic inventory/connection setuppackage installation, template rednering and service configuration at runtime
+Therefore I will recommend Packer Golden AMI as it is significantly faster

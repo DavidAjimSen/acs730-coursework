@@ -1,0 +1,490 @@
+deploy	UNKNOWN STEP	﻿2026-12-04T00:57:44.8176152Z Current runner version: '2.338.2'
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8193941Z ##[group]Runner Image Provisioner
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8194598Z Hosted Compute Agent
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8194987Z Version: 20261111.635
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8195390Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8196080Z Build Date: 2026-11-11T01:49:01Z
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8196513Z Worker ID: {96c8b99d-b2af-4247-8580-ed972ad21007}
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8196973Z Region: centralus
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8197371Z Cloud: Azure
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8197716Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8198608Z ##[group]Operating System
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8199027Z Ubuntu
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8199402Z 26.04.1
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8199737Z LTS
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8200065Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8200520Z ##[group]Runner Image
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8200916Z Image: ubuntu-26.04
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8201316Z Version: 20261122.9.1
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8202115Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8203057Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8203647Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8204462Z ##[group]GITHUB_TOKEN Permissions
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8206189Z Contents: read
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8206567Z Metadata: read
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8206920Z Packages: read
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8207323Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8208709Z Secret source: Actions
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8209379Z Cache mode: write
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8209824Z Prepare workflow directory
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8499058Z Prepare all required actions
+deploy	UNKNOWN STEP	2026-12-04T00:57:44.8543928Z Getting action download info
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.0944342Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.1866595Z Download action repository 'aws-actions/configure-aws-credentials@v4' (SHA:7474bc4690e29a8392af63c5b98e7449536d5c3a)
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.5225479Z Download action repository 'hashicorp/setup-terraform@v3' (SHA:b9cd54a3c349d3f38e8881555d616ced269862dd)
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9351155Z Complete job name: deploy
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9901160Z ##[group]Run actions/checkout@v4
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9901627Z with:
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9901935Z   repository: DavidAjimSen/acs730-coursework
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9904213Z   token: ***
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9904491Z   ssh-strict: true
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9904775Z   ssh-user: git
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9905060Z   persist-credentials: true
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9905378Z   clean: true
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9905805Z   sparse-checkout-cone-mode: true
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9906166Z   fetch-depth: 1
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9906448Z   fetch-tags: false
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9906736Z   show-progress: true
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9907028Z   lfs: false
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9907308Z   submodules: false
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9907612Z   set-safe-directory: true
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9907937Z   allow-unsafe-pr-checkout: false
+deploy	UNKNOWN STEP	2026-12-04T00:57:45.9908356Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2118141Z Syncing repository: DavidAjimSen/acs730-coursework
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2120335Z ##[group]Getting Git version info
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2121303Z Working directory is '/home/runner/work/acs730-coursework/acs730-coursework'
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2122480Z [command]/usr/bin/git version
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2123077Z git version 2.56.1
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2137798Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2149602Z Temporarily overriding HOME='/home/runner/work/_temp/dc4ed7df-140d-49b7-a080-c4bb10f23051' before making global git config changes
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2151298Z Adding repository directory to the temporary git global config as a safe directory
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2153314Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/acs730-coursework/acs730-coursework
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2214631Z Deleting the contents of '/home/runner/work/acs730-coursework/acs730-coursework'
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2216917Z ##[group]Initializing the repository
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2220065Z [command]/usr/bin/git init /home/runner/work/acs730-coursework/acs730-coursework
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2311022Z hint: Using 'master' as the name for the initial branch. This default branch name
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2311707Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2312295Z hint: to use in all of your new repositories, which will suppress this warning,
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2313085Z hint: call:
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2313356Z hint:
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2313716Z hint: 	git config --global init.defaultBranch <name>
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2314116Z hint:
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2314513Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2315093Z hint: 'development'. The just-created branch can be renamed via this command:
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2315716Z hint:
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2316012Z hint: 	git branch -m <name>
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2316509Z hint:
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2317145Z hint: Disable this message with "git config set advice.defaultBranchName false"
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2328449Z Initialized empty Git repository in /home/runner/work/acs730-coursework/acs730-coursework/.git/
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2333575Z [command]/usr/bin/git remote add origin https://github.com/DavidAjimSen/acs730-coursework
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2390510Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2391357Z ##[group]Disabling automatic garbage collection
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2393080Z [command]/usr/bin/git config --local gc.auto 0
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2423089Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2423781Z ##[group]Setting up auth
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2428817Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2466400Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2858205Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.2886325Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.3113028Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.3142051Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.3363618Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.3403835Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.3404478Z ##[group]Fetching the repository
+deploy	UNKNOWN STEP	2026-12-04T00:57:46.3410928Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +f83158a9d577ddc8cb18991bb0287829fbc16f24:refs/remotes/origin/main
+deploy	UNKNOWN STEP	2026-12-04T00:57:49.2758257Z From https://github.com/DavidAjimSen/acs730-coursework
+deploy	UNKNOWN STEP	2026-12-04T00:57:49.2758799Z  * [new ref]           f83158a9d577ddc8cb18991bb0287829fbc16f24 -> origin/main
+deploy	UNKNOWN STEP	2026-12-04T00:57:49.2760806Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:49.2761250Z ##[group]Determining the checkout info
+deploy	UNKNOWN STEP	2026-12-04T00:57:49.2766945Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:49.2767420Z [command]/usr/bin/git sparse-checkout disable
+deploy	UNKNOWN STEP	2026-12-04T00:57:49.2815478Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+deploy	UNKNOWN STEP	2026-12-04T00:57:49.2839499Z ##[group]Checking out the ref
+deploy	UNKNOWN STEP	2026-12-04T00:57:49.2842340Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.3402398Z Updating files:  54% (19965/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.4536483Z Updating files:  55% (20254/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.4740725Z Updating files:  56% (20622/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.4909684Z Updating files:  57% (20991/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.5325411Z Updating files:  58% (21359/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.5633797Z Updating files:  59% (21727/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.5874884Z Updating files:  60% (22095/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.6127177Z Updating files:  61% (22464/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.6361532Z Updating files:  62% (22832/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.6616783Z Updating files:  63% (23200/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.6871831Z Updating files:  64% (23568/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.7196651Z Updating files:  65% (23937/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.7430545Z Updating files:  66% (24305/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.7611466Z Updating files:  67% (24673/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.7809755Z Updating files:  68% (25041/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.9061617Z Updating files:  69% (25410/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.9165820Z Updating files:  70% (25778/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.9358240Z Updating files:  71% (26146/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.9545133Z Updating files:  72% (26514/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.9716104Z Updating files:  73% (26883/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:50.9848860Z Updating files:  74% (27251/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.0053544Z Updating files:  75% (27619/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.0289550Z Updating files:  76% (27987/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.0480182Z Updating files:  77% (28356/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.0667946Z Updating files:  78% (28724/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.0842390Z Updating files:  79% (29092/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.0990313Z Updating files:  80% (29460/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.1171065Z Updating files:  81% (29829/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.1326280Z Updating files:  82% (30197/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.1471312Z Updating files:  83% (30565/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.1635502Z Updating files:  84% (30933/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.1791446Z Updating files:  85% (31302/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.1992995Z Updating files:  86% (31670/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.2150563Z Updating files:  87% (32038/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.2327229Z Updating files:  88% (32406/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.2527345Z Updating files:  89% (32775/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.2681303Z Updating files:  90% (33143/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.2871220Z Updating files:  91% (33511/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.3033898Z Updating files:  92% (33879/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.3125857Z Updating files:  93% (34248/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.3208900Z Updating files:  93% (34433/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.3878979Z Updating files:  94% (34616/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.4078623Z Updating files:  95% (34984/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.4270965Z Updating files:  96% (35352/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.4516135Z Updating files:  97% (35721/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.4768792Z Updating files:  98% (36089/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5054025Z Updating files:  99% (36457/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5054373Z Updating files: 100% (36825/36825)
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5054706Z Updating files: 100% (36825/36825), done.
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5366349Z Switched to a new branch 'main'
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5370975Z branch 'main' set up to track 'origin/main'.
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5460917Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5505894Z [command]/usr/bin/git log -1 --format=%H
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5527070Z f83158a9d577ddc8cb18991bb0287829fbc16f24
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5787769Z ##[group]Run aws-actions/configure-aws-credentials@v4
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5787991Z with:
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5788297Z   aws-access-key-id: ***
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5788510Z   aws-secret-access-key: ***
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5790430Z   aws-session-token: ***
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5790570Z   aws-region: us-east-1
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5790717Z   audience: sts.amazonaws.com
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5790881Z   output-env-credentials: true
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.5791036Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8150829Z Proceeding with IAM user credentials
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8283582Z ##[group]Run hashicorp/setup-terraform@v3
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8283770Z with:
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8283919Z   cli_config_credentials_hostname: app.terraform.io
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8284109Z   terraform_version: latest
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8284264Z   terraform_wrapper: true
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8284397Z env:
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8284521Z   AWS_DEFAULT_REGION: us-east-1
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8284676Z   AWS_REGION: us-east-1
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8284921Z   AWS_ACCESS_KEY_ID: ***
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8285294Z   AWS_SECRET_ACCESS_KEY: ***
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8287387Z   AWS_SESSION_TOKEN: ***
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.8287521Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.9199534Z (node:2208) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+deploy	UNKNOWN STEP	2026-12-04T00:57:51.9200131Z (Use `node --trace-deprecation ...` to show where the warning was created)
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.2844042Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/55ea177c-0a37-4af8-b47b-8ff23c1ab8a9
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9342626Z ##[group]Run terraform init
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9342861Z ^[[36;1mterraform init^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9343033Z ^[[36;1mterraform apply -auto-approve^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9343284Z ^[[36;1mdate +%s > /tmp/start_ts     # approximate start time for the timing report^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9376715Z shell: /usr/bin/bash -e {0}
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9376882Z env:
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9377030Z   AWS_DEFAULT_REGION: us-east-1
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9377190Z   AWS_REGION: us-east-1
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9377464Z   AWS_ACCESS_KEY_ID: ***
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9377670Z   AWS_SECRET_ACCESS_KEY: ***
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9379540Z   AWS_SESSION_TOKEN: ***
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9379760Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/55b850d6-eb01-4d62-b1d3-c0bfadbd1ea8
+deploy	UNKNOWN STEP	2026-12-04T00:57:52.9379995Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:57:53.1789171Z ^[[0m^[[1mInitializing the backend...^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:57:53.1792598Z 
+deploy	UNKNOWN STEP	2026-12-04T00:57:53.1793151Z ^[[0m^[[1mInitializing provider plugins...^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:57:53.1793527Z - Reusing version 5.100.0 of hashicorp/aws from the dependency lock file
+deploy	UNKNOWN STEP	2026-12-04T00:57:53.4331235Z - Installing hashicorp/aws v5.100.0...
+deploy	UNKNOWN STEP	2026-12-04T00:57:58.5974894Z - Installed hashicorp/aws v5.100.0 (signed by HashiCorp)
+deploy	UNKNOWN STEP	2026-12-04T00:57:58.5975194Z 
+deploy	UNKNOWN STEP	2026-12-04T00:57:58.5976061Z ^[[0m^[[1m^[[32mTerraform has been successfully initialized!^[[0m^[[32m^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:57:58.5976304Z ^[[0m^[[32m
+deploy	UNKNOWN STEP	2026-12-04T00:57:58.5976729Z You may now begin working with Terraform. Try running "terraform plan" to see
+deploy	UNKNOWN STEP	2026-12-04T00:57:58.5977195Z any changes that are required for your infrastructure. All Terraform commands
+deploy	UNKNOWN STEP	2026-12-04T00:57:58.5977535Z should now work.
+deploy	UNKNOWN STEP	2026-12-04T00:57:58.5977663Z 
+deploy	UNKNOWN STEP	2026-12-04T00:57:58.5977838Z If you ever set or change modules or backend configuration for Terraform,
+deploy	UNKNOWN STEP	2026-12-04T00:57:58.5978290Z rerun this command to reinitialize your working directory. If you forget, other
+deploy	UNKNOWN STEP	2026-12-04T00:57:58.5978738Z commands will detect it and remind you to do so if necessary.^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:00.6354149Z ^[[0m^[[1mdata.aws_ami.al2023: Reading...^[[0m^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.5235168Z ^[[0m^[[1mdata.aws_ami.al2023: Read complete after 1s [id=ami-000d209a4fc9822c4]^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6264029Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6264493Z Terraform used the selected providers to generate the following execution
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6264962Z plan. Resource actions are indicated with the following symbols:
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6265754Z   ^[[32m+^[[0m create^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6265899Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6266016Z Terraform will perform the following actions:
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6266264Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6266417Z ^[[1m  # aws_instance.web^[[0m will be created
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6266737Z ^[[0m  ^[[32m+^[[0m^[[0m resource "aws_instance" "web" {
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6267144Z       ^[[32m+^[[0m^[[0m ami                                  = "ami-000d209a4fc9822c4"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6267558Z       ^[[32m+^[[0m^[[0m arn                                  = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6267999Z       ^[[32m+^[[0m^[[0m associate_public_ip_address          = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6268440Z       ^[[32m+^[[0m^[[0m availability_zone                    = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6269330Z       ^[[32m+^[[0m^[[0m cpu_core_count                       = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6269745Z       ^[[32m+^[[0m^[[0m cpu_threads_per_core                 = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6270164Z       ^[[32m+^[[0m^[[0m disable_api_stop                     = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6270936Z       ^[[32m+^[[0m^[[0m disable_api_termination              = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6271371Z       ^[[32m+^[[0m^[[0m ebs_optimized                        = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6271815Z       ^[[32m+^[[0m^[[0m enable_primary_ipv6                  = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6272235Z       ^[[32m+^[[0m^[[0m get_password_data                    = false
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6272637Z       ^[[32m+^[[0m^[[0m host_id                              = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6273387Z       ^[[32m+^[[0m^[[0m host_resource_group_arn              = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6274396Z       ^[[32m+^[[0m^[[0m iam_instance_profile                 = "LabInstanceProfile"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6274676Z       ^[[32m+^[[0m^[[0m id                                   = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6274959Z       ^[[32m+^[[0m^[[0m instance_initiated_shutdown_behavior = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6275258Z       ^[[32m+^[[0m^[[0m instance_lifecycle                   = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6275536Z       ^[[32m+^[[0m^[[0m instance_state                       = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6276037Z       ^[[32m+^[[0m^[[0m instance_type                        = "t3.micro"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6276309Z       ^[[32m+^[[0m^[[0m ipv6_address_count                   = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6276586Z       ^[[32m+^[[0m^[[0m ipv6_addresses                       = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6276882Z       ^[[32m+^[[0m^[[0m key_name                             = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6277166Z       ^[[32m+^[[0m^[[0m monitoring                           = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6277435Z       ^[[32m+^[[0m^[[0m outpost_arn                          = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6277721Z       ^[[32m+^[[0m^[[0m password_data                        = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6278078Z       ^[[32m+^[[0m^[[0m placement_group                      = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6278533Z       ^[[32m+^[[0m^[[0m placement_partition_number           = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6278988Z       ^[[32m+^[[0m^[[0m primary_network_interface_id         = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6279416Z       ^[[32m+^[[0m^[[0m private_dns                          = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6279858Z       ^[[32m+^[[0m^[[0m private_ip                           = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6280328Z       ^[[32m+^[[0m^[[0m public_dns                           = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6280834Z       ^[[32m+^[[0m^[[0m public_ip                            = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6281315Z       ^[[32m+^[[0m^[[0m secondary_private_ips                = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6281814Z       ^[[32m+^[[0m^[[0m security_groups                      = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6282259Z       ^[[32m+^[[0m^[[0m source_dest_check                    = true
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6282712Z       ^[[32m+^[[0m^[[0m spot_instance_request_id             = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6283194Z       ^[[32m+^[[0m^[[0m subnet_id                            = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6283618Z       ^[[32m+^[[0m^[[0m tags                                 = {
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6283976Z           ^[[32m+^[[0m^[[0m "Name"      = "a2-web"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6284328Z           ^[[32m+^[[0m^[[0m "Project"   = "assignment2"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6284668Z           ^[[32m+^[[0m^[[0m "Role"      = "web"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6284986Z           ^[[32m+^[[0m^[[0m "user_data" = <<-EOT
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6285263Z                 #!/bin/bash
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6285564Z                 echo "set enable-bracketed-paste off" >> /etc/inputrc
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6285980Z             EOT
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6286169Z         }
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6286439Z       ^[[32m+^[[0m^[[0m tags_all                             = {
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6286772Z           ^[[32m+^[[0m^[[0m "Name"      = "a2-web"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6287264Z           ^[[32m+^[[0m^[[0m "Project"   = "assignment2"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6287597Z           ^[[32m+^[[0m^[[0m "Role"      = "web"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6287917Z           ^[[32m+^[[0m^[[0m "user_data" = <<-EOT
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6288187Z                 #!/bin/bash
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6288485Z                 echo "set enable-bracketed-paste off" >> /etc/inputrc
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6288816Z             EOT
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6289012Z         }
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6289333Z       ^[[32m+^[[0m^[[0m tenancy                              = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6289964Z       ^[[32m+^[[0m^[[0m user_data                            = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6290445Z       ^[[32m+^[[0m^[[0m user_data_base64                     = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6290902Z       ^[[32m+^[[0m^[[0m user_data_replace_on_change          = false
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6291472Z       ^[[32m+^[[0m^[[0m vpc_security_group_ids               = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6291783Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6292009Z       ^[[32m+^[[0m^[[0m capacity_reservation_specification (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6292283Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6292446Z       ^[[32m+^[[0m^[[0m cpu_options (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6292650Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6292825Z       ^[[32m+^[[0m^[[0m ebs_block_device (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6293043Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6293206Z       ^[[32m+^[[0m^[[0m enclave_options (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6293422Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6293606Z       ^[[32m+^[[0m^[[0m ephemeral_block_device (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6293837Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6294030Z       ^[[32m+^[[0m^[[0m instance_market_options (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6294258Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6294433Z       ^[[32m+^[[0m^[[0m maintenance_options (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6294663Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6294839Z       ^[[32m+^[[0m^[[0m metadata_options (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6295054Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6295222Z       ^[[32m+^[[0m^[[0m network_interface (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6295469Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6295807Z       ^[[32m+^[[0m^[[0m private_dns_name_options (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6296048Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6296216Z       ^[[32m+^[[0m^[[0m root_block_device (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6296515Z     }
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6296639Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6296801Z ^[[1m  # aws_security_group.web^[[0m will be created
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6297187Z ^[[0m  ^[[32m+^[[0m^[[0m resource "aws_security_group" "web" {
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6297613Z       ^[[32m+^[[0m^[[0m arn                    = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6298045Z       ^[[32m+^[[0m^[[0m description            = "Managed by Terraform"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6298434Z       ^[[32m+^[[0m^[[0m egress                 = [
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6298743Z           ^[[32m+^[[0m^[[0m {
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6299036Z               ^[[32m+^[[0m^[[0m cidr_blocks      = [
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6299367Z                   ^[[32m+^[[0m^[[0m "0.0.0.0/0",
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6299646Z                 ]
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6299906Z               ^[[32m+^[[0m^[[0m from_port        = 0
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6300248Z               ^[[32m+^[[0m^[[0m ipv6_cidr_blocks = []
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6300589Z               ^[[32m+^[[0m^[[0m prefix_list_ids  = []
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6300939Z               ^[[32m+^[[0m^[[0m protocol         = "-1"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6301274Z               ^[[32m+^[[0m^[[0m security_groups  = []
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6301610Z               ^[[32m+^[[0m^[[0m self             = false
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6301944Z               ^[[32m+^[[0m^[[0m to_port          = 0
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6302311Z                 ^[[90m# (1 unchanged attribute hidden)^[[0m^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6302604Z             },
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6302797Z         ]
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6303078Z       ^[[32m+^[[0m^[[0m id                     = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6303437Z       ^[[32m+^[[0m^[[0m ingress                = [
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6303741Z           ^[[32m+^[[0m^[[0m {
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6304021Z               ^[[32m+^[[0m^[[0m cidr_blocks      = [
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6304475Z                   ^[[32m+^[[0m^[[0m "172.31.0.0/16",
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6304736Z                 ]
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6305001Z               ^[[32m+^[[0m^[[0m from_port        = 80
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6305331Z               ^[[32m+^[[0m^[[0m ipv6_cidr_blocks = []
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6305792Z               ^[[32m+^[[0m^[[0m prefix_list_ids  = []
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6306122Z               ^[[32m+^[[0m^[[0m protocol         = "tcp"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6306445Z               ^[[32m+^[[0m^[[0m security_groups  = []
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6306908Z               ^[[32m+^[[0m^[[0m self             = false
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6307221Z               ^[[32m+^[[0m^[[0m to_port          = 80
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6307560Z                 ^[[90m# (1 unchanged attribute hidden)^[[0m^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6307839Z             },
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6308033Z         ]
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6308317Z       ^[[32m+^[[0m^[[0m name                   = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6308694Z       ^[[32m+^[[0m^[[0m name_prefix            = "a2-web-"
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6309081Z       ^[[32m+^[[0m^[[0m owner_id               = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6309465Z       ^[[32m+^[[0m^[[0m revoke_rules_on_delete = false
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6309848Z       ^[[32m+^[[0m^[[0m tags_all               = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6310250Z       ^[[32m+^[[0m^[[0m vpc_id                 = (known after apply)
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6310560Z     }
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6310665Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.6310842Z ^[[1mPlan:^[[0m ^[[0m2 to add, 0 to change, 0 to destroy.
+deploy	UNKNOWN STEP	2026-12-04T00:58:01.9809875Z ^[[0m^[[1maws_security_group.web: Creating...^[[0m^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:04.8561987Z ^[[0m^[[1maws_security_group.web: Creation complete after 3s [id=sg-054db45e61904da3f]^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:04.8914556Z ^[[0m^[[1maws_instance.web: Creating...^[[0m^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:14.8941399Z ^[[0m^[[1maws_instance.web: Still creating... [00m10s elapsed]^[[0m^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:17.9358851Z ^[[0m^[[1maws_instance.web: Creation complete after 13s [id=i-0594d4938fd86bcc1]^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:17.9780836Z ^[[0m^[[1m^[[32m
+deploy	UNKNOWN STEP	2026-12-04T00:58:17.9781414Z Apply complete! Resources: 2 added, 0 changed, 0 destroyed.^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0055166Z ##[group]Run pip install ansible boto3 botocore
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0055405Z ^[[36;1mpip install ansible boto3 botocore^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0055858Z ^[[36;1mansible-galaxy collection install amazon.aws community.aws^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0056345Z ^[[36;1mcurl -s "https://s3.amazonaws.com/session-manager-downloads/plugin/latest/ubuntu_64bit/session-manager-plugin.deb" -o /tmp/smp.deb^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0056710Z ^[[36;1msudo dpkg -i /tmp/smp.deb^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0084541Z shell: /usr/bin/bash -e {0}
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0084693Z env:
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0084829Z   AWS_DEFAULT_REGION: us-east-1
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0084983Z   AWS_REGION: us-east-1
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0085369Z   AWS_ACCESS_KEY_ID: ***
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0085763Z   AWS_SECRET_ACCESS_KEY: ***
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0087656Z   AWS_SESSION_TOKEN: ***
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0087895Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/55b850d6-eb01-4d62-b1d3-c0bfadbd1ea8
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.0088127Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.2983028Z Defaulting to user installation because normal site-packages is not writeable
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.6098449Z Collecting ansible
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.6610986Z   Downloading ansible-15.1.0-py3-none-any.whl.metadata (8.1 kB)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.6702628Z Requirement already satisfied: boto3 in /usr/lib/python3/dist-packages (1.40.72)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.6766081Z Requirement already satisfied: botocore in /usr/lib/python3/dist-packages (1.40.72)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.7092681Z Collecting ansible-core~=2.22.1 (from ansible)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.7245543Z   Downloading ansible_core-2.22.1-py3-none-any.whl.metadata (7.9 kB)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.7284697Z Requirement already satisfied: jinja2>=3.1.0 in /usr/lib/python3/dist-packages (from ansible-core~=2.22.1->ansible) (3.1.6)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.7287156Z Requirement already satisfied: PyYAML>=5.1 in /usr/lib/python3/dist-packages (from ansible-core~=2.22.1->ansible) (6.0.3)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.7289086Z Requirement already satisfied: cryptography in /usr/lib/python3/dist-packages (from ansible-core~=2.22.1->ansible) (46.0.5)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.7290989Z Requirement already satisfied: packaging in /usr/lib/python3/dist-packages (from ansible-core~=2.22.1->ansible) (26.0)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.7437967Z Collecting resolvelib<2.0.0,>=0.8.0 (from ansible-core~=2.22.1->ansible)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.7590004Z   Downloading resolvelib-1.2.1-py3-none-any.whl.metadata (3.7 kB)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.7759684Z Requirement already satisfied: jmespath<2.0.0,>=0.7.1 in /usr/lib/python3/dist-packages (from boto3) (1.0.1)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.8000480Z Requirement already satisfied: s3transfer<0.15.0,>=0.14.0 in /usr/lib/python3/dist-packages (from boto3) (0.14.0)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.8011965Z Requirement already satisfied: python-dateutil<3.0.0,>=2.1 in /usr/lib/python3/dist-packages (from botocore) (2.9.0)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.8017928Z Requirement already satisfied: urllib3!=2.2.0,<3,>=1.25.4 in /usr/lib/python3/dist-packages (from botocore) (2.6.3)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.8104106Z Requirement already satisfied: MarkupSafe>=2.0 in /usr/lib/python3/dist-packages (from jinja2>=3.1.0->ansible-core~=2.22.1->ansible) (3.0.3)
+deploy	UNKNOWN STEP	2026-12-04T00:58:18.8548518Z Downloading ansible-15.1.0-py3-none-any.whl (52.0 MB)
+deploy	UNKNOWN STEP	2026-12-04T00:58:19.6755504Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 52.0/52.0 MB 66.0 MB/s eta 0:00:00
+deploy	UNKNOWN STEP	2026-12-04T00:58:19.6912027Z Downloading ansible_core-2.22.1-py3-none-any.whl (2.5 MB)
+deploy	UNKNOWN STEP	2026-12-04T00:58:19.7102441Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.5/2.5 MB 129.0 MB/s eta 0:00:00
+deploy	UNKNOWN STEP	2026-12-04T00:58:19.7253752Z Downloading resolvelib-1.2.1-py3-none-any.whl (18 kB)
+deploy	UNKNOWN STEP	2026-12-04T00:58:20.9116525Z Installing collected packages: resolvelib, ansible-core, ansible
+deploy	UNKNOWN STEP	2026-12-04T00:58:33.5761453Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:33.5771252Z Successfully installed ansible-15.1.0 ansible-core-2.22.1 resolvelib-1.2.1
+deploy	UNKNOWN STEP	2026-12-04T00:58:34.5414961Z Starting galaxy collection install process
+deploy	UNKNOWN STEP	2026-12-04T00:58:34.5416212Z Nothing to do. All requested collections are already installed. If you want to reinstall them, consider using `--force`.
+deploy	UNKNOWN STEP	2026-12-04T00:58:35.8480308Z (Reading database ... 214389 files and directories currently installed.)
+deploy	UNKNOWN STEP	2026-12-04T00:58:35.8519133Z Preparing to unpack /tmp/smp.deb ...
+deploy	UNKNOWN STEP	2026-12-04T00:58:35.8718190Z Start removing session-manager-plugin
+deploy	UNKNOWN STEP	2026-12-04T00:58:35.8758599Z Preparing for install
+deploy	UNKNOWN STEP	2026-12-04T00:58:35.8760046Z Unpacking session-manager-plugin (1.2.896.0-1) over (1.2.896.0-1) ...
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.0648779Z Session-manager-plugin removed
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.1824969Z Setting up session-manager-plugin (1.2.896.0-1) ...
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.1938395Z Creating symbolic link for session-manager-plugin
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2152507Z ##[group]Run for i in $(seq 1 30); do
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2152727Z ^[[36;1mfor i in $(seq 1 30); do^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2152918Z ^[[36;1m  n=$(aws ssm describe-instance-information \^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2153263Z ^[[36;1m      --query "length(InstanceInformationList[?PingStatus=='Online'])" --output text)^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2153562Z ^[[36;1m  echo "online: $n"; [ "$n" -ge 1 ] && break; sleep 10^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2153756Z ^[[36;1mdone^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2181597Z shell: /usr/bin/bash -e {0}
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2181751Z env:
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2181886Z   AWS_DEFAULT_REGION: us-east-1
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2182048Z   AWS_REGION: us-east-1
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2182333Z   AWS_ACCESS_KEY_ID: ***
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2182543Z   AWS_SECRET_ACCESS_KEY: ***
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2184451Z   AWS_SESSION_TOKEN: ***
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2184683Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/55b850d6-eb01-4d62-b1d3-c0bfadbd1ea8
+deploy	UNKNOWN STEP	2026-12-04T00:58:36.2184920Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.0220904Z online: 4
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.0763318Z ##[group]Run ansible-playbook -i inventory/aws_ec2.yml site.yml
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.0763629Z ^[[36;1mansible-playbook -i inventory/aws_ec2.yml site.yml^[[0m
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.0792376Z shell: /usr/bin/bash -e {0}
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.0792541Z env:
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.0792679Z   AWS_DEFAULT_REGION: us-east-1
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.0792834Z   AWS_REGION: us-east-1
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.0793149Z   AWS_ACCESS_KEY_ID: ***
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.0793354Z   AWS_SECRET_ACCESS_KEY: ***
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.0795271Z   AWS_SESSION_TOKEN: ***
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.0795502Z   TERRAFORM_CLI_PATH: /home/runner/work/_temp/55b850d6-eb01-4d62-b1d3-c0bfadbd1ea8
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.0795921Z ##[endgroup]
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.8422265Z [WARNING]: Deprecation warnings can be disabled by setting `deprecation_warnings=False` in ansible.cfg.
+deploy	UNKNOWN STEP	2026-12-04T00:58:41.8422933Z [DEPRECATION WARNING]: The 'tags' host variable is deprecated. Use 'ec2_tags' instead. This feature will be removed from collection 'amazon.aws' in a release after 2026-12-01.
+deploy	UNKNOWN STEP	2026-12-04T00:58:43.5923378Z [WARNING]: Found variable using reserved name 'tags'.
+deploy	UNKNOWN STEP	2026-12-04T00:58:43.5923632Z Origin: <unknown>
+deploy	UNKNOWN STEP	2026-12-04T00:58:43.5923716Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:43.5923798Z tags
+deploy	UNKNOWN STEP	2026-12-04T00:58:43.5923871Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:43.5938940Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:43.5939115Z PLAY [role_web] ****************************************************************
+deploy	UNKNOWN STEP	2026-12-04T00:58:43.5939293Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:43.5939402Z TASK [Gathering Facts] *********************************************************
+deploy	UNKNOWN STEP	2026-12-04T00:58:48.3589280Z ok: [i-074a14fa7a83cb43b]
+deploy	UNKNOWN STEP	2026-12-04T00:58:48.3589588Z ok: [i-0594d4938fd86bcc1]
+deploy	UNKNOWN STEP	2026-12-04T00:58:48.3589739Z 
+deploy	UNKNOWN STEP	2026-12-04T00:58:48.3589924Z TASK [webserver : Install nginx] ***********************************************
+deploy	UNKNOWN STEP	2026-12-04T00:59:20.7309733Z changed: [i-074a14fa7a83cb43b]
+deploy	UNKNOWN STEP	2026-12-04T00:59:20.7310060Z changed: [i-0594d4938fd86bcc1]
+deploy	UNKNOWN STEP	2026-12-04T00:59:20.7310218Z 
+deploy	UNKNOWN STEP	2026-12-04T00:59:20.7310448Z TASK [webserver : Deploy index page] *******************************************
+deploy	UNKNOWN STEP	2026-12-04T00:59:25.1021786Z [DEPRECATION WARNING]: INJECT_FACTS_AS_VARS default to `True` is deprecated, top-level facts will not be auto injected after the change. This feature will be removed from ansible-core version 2.24.
+deploy	UNKNOWN STEP	2026-12-04T00:59:25.1022483Z Origin: /home/runner/work/acs730-coursework/acs730-coursework/assignment2/ansible/roles/webserver/templates/index.html.j2
+deploy	UNKNOWN STEP	2026-12-04T00:59:25.1022750Z 
+deploy	UNKNOWN STEP	2026-12-04T00:59:25.1022850Z Use `ansible_facts["fact_name"]` (no `ansible_` prefix) instead.
+deploy	UNKNOWN STEP	2026-12-04T00:59:25.1023002Z 
+deploy	UNKNOWN STEP	2026-12-04T00:59:25.3382260Z changed: [i-074a14fa7a83cb43b]
+deploy	UNKNOWN STEP	2026-12-04T00:59:25.3382497Z changed: [i-0594d4938fd86bcc1]
+deploy	UNKNOWN STEP	2026-12-04T00:59:25.3382599Z 
+deploy	UNKNOWN STEP	2026-12-04T00:59:25.3382725Z TASK [webserver : Enable and start nginx] **************************************
+deploy	UNKNOWN STEP	2026-12-04T00:59:29.3743485Z changed: [i-074a14fa7a83cb43b]
+deploy	UNKNOWN STEP	2026-12-04T00:59:29.3744598Z changed: [i-0594d4938fd86bcc1]
+deploy	UNKNOWN STEP	2026-12-04T00:59:29.3745037Z 
+deploy	UNKNOWN STEP	2026-12-04T00:59:29.3745331Z RUNNING HANDLER [webserver : Reload nginx] *************************************
+deploy	UNKNOWN STEP	2026-12-04T00:59:32.7320224Z changed: [i-074a14fa7a83cb43b]
+deploy	UNKNOWN STEP	2026-12-04T00:59:32.7320467Z changed: [i-0594d4938fd86bcc1]
+deploy	UNKNOWN STEP	2026-12-04T00:59:32.7320624Z 
+deploy	UNKNOWN STEP	2026-12-04T00:59:32.7320762Z PLAY RECAP *********************************************************************
+deploy	UNKNOWN STEP	2026-12-04T00:59:32.7321112Z i-0594d4938fd86bcc1        : ok=5    changed=4    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+deploy	UNKNOWN STEP	2026-12-04T00:59:32.7321500Z i-074a14fa7a83cb43b        : ok=5    changed=4    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   
+deploy	UNKNOWN STEP	2026-12-04T00:59:32.7321713Z 
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.0153411Z Post job cleanup.
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.0918859Z Post job cleanup.
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.1536829Z [command]/usr/bin/git version
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.1562359Z git version 2.56.1
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.1589047Z Temporarily overriding HOME='/home/runner/work/_temp/9232279e-68c1-4ad2-a3b1-8f4b23bc0ee2' before making global git config changes
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.1590023Z Adding repository directory to the temporary git global config as a safe directory
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.1591688Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/acs730-coursework/acs730-coursework
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.1629301Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.1660569Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.2024095Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.2053237Z http.https://github.com/.extraheader
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.2059364Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.2102257Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.2414895Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.2448737Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.2877244Z Cleaning up orphan processes
+deploy	UNKNOWN STEP	2026-12-04T00:59:33.3137932Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, aws-actions/configure-aws-credentials@v4, hashicorp/setup-terraform@v3. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
