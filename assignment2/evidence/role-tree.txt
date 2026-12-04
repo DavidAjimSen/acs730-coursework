@@ -1,0 +1,9 @@
+ansible/roles/webserver/README.md
+ansible/roles/webserver/defaults/main.yml
+ansible/roles/webserver/handlers/main.yml
+ansible/roles/webserver/meta/main.yml
+ansible/roles/webserver/tasks/main.yml
+ansible/roles/webserver/templates/index.html.j2
+ansible/roles/webserver/tests/inventory
+ansible/roles/webserver/tests/test.yml
+ansible/roles/webserver/vars/main.yml

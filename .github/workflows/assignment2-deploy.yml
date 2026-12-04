@@ -1,0 +1,50 @@
+name: assignment2-deploy
+on:
+  push:
+    branches: [main, assignment2]
+    paths: ['assignment2/**']
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: assignment2
+    steps:
+      - uses: actions/checkout@v4
+
+      # Reuse the same credentials step as your assignment 1 workflow.
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-session-token: ${{ secrets.AWS_SESSION_TOKEN }}
+          aws-region: us-east-1
+
+      - uses: hashicorp/setup-terraform@v3
+
+      - name: Terraform apply
+        run: |
+          terraform init
+          terraform apply -auto-approve
+          date +%s > /tmp/start_ts     # approximate start time for the timing report
+
+      - name: Install Ansible and the SSM plugin
+        run: |
+          pip install ansible boto3 botocore
+          ansible-galaxy collection install amazon.aws community.aws
+          curl -s "https://s3.amazonaws.com/session-manager-downloads/plugin/latest/ubuntu_64bit/session-manager-plugin.deb" -o /tmp/smp.deb
+          sudo dpkg -i /tmp/smp.deb
+
+      - name: Wait for instances to register with SSM
+        run: |
+          for i in $(seq 1 30); do
+            n=$(aws ssm describe-instance-information \
+                --query "length(InstanceInformationList[?PingStatus=='Online'])" --output text)
+            echo "online: $n"; [ "$n" -ge 1 ] && break; sleep 10
+          done
+
+      - name: Run Ansible role
+        working-directory: assignment2/ansible
+        run: ansible-playbook -i inventory/aws_ec2.yml site.yml
