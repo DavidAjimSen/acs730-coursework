@@ -1,7 +1,7 @@
 name: assignment2-deploy
 on:
   push:
-    branches: [main]
+    branches: [main, assignment2]
     paths: ['assignment2/**']
   workflow_dispatch:
 
