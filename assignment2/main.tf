@@ -45,15 +45,14 @@ resource "aws_instance" "web" {
   iam_instance_profile   = "LabInstanceProfile"
   vpc_security_group_ids = [aws_security_group.web.id]
 
-  tags = {
-    Name    = "a2-web"
-    Project = "assignment2"
-    Role    = "web"
-
   user_data = <<-EOF
     #!/bin/bash
     echo "set enable-bracketed-paste off" >> /etc/inputrc
   EOF
+  tags = {
+    Name    = "a2-web"
+    Project = "assignment2"
+    Role    = "web"
 
   }
 }
